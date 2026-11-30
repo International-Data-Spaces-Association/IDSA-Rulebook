@@ -26,7 +26,7 @@ Interoperability can be achieved at different levels, depending on the
 degree of integration and alignment of the data and systems involved.
 Two well-known frameworks that define interoperability levels are the
 [ISO/IEC
-19941](https://standards.iso.org/ittf/PubliclyAvailableStandards/c079573_ISO_IEC_19944-1_2020(E).zip)
+19941-1](https://standards.iso.org/ittf/PubliclyAvailableStandards/c079573_ISO_IEC_19944-1_2020(E).zip)
 standard for cloud computing interoperability and portability, and the
 European Interoperability Framework for public services. Both frameworks
 identify four main levels of interoperability: technical (transport &
@@ -59,8 +59,8 @@ practices for Data Spaces.
 
 ## Guiding principles for Data Spaces
 
-As described in the previous sections, there are [guiding principles](./2.%20Guiding_Principles/)
-in Data Spaces that are not only shaping the [functional requirements](./3.%20Functional_Requirements/), but also take effect in reasoning over interoperability. Those guiding
+As described in the previous sections, there are [guiding principles](002_GuidingPrinciples.md)
+in Data Spaces that are not only shaping the [functional requirements](100_Functional_Requirements.md), but also take effect in reasoning over interoperability. Those guiding
 principles are the foundation of any interoperability framework for
 Data Spaces. Let's have a closer look at those fundamental principles
 again:
