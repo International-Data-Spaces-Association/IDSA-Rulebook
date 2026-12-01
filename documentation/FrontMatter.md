@@ -1,4 +1,4 @@
-# IDSA Rulebook 2026-3 #
+# IDSA Rulebook 2026-4 #
 
 ## Publisher ##
 
