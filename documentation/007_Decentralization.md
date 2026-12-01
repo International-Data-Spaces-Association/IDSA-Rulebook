@@ -12,7 +12,7 @@ At the heart of decentralized data space architecture is the principle of partic
 
 ## Protocols for Interoperability: Leveraging DSP and DCP
 
-Interoperability is essential for data spaces to function as collaborative, decentralized meshes of participants. With software agent (e.g. connectors) implementations leveraging [Data Space Protocol (DSP)](https://eclipse-dataspace-protocol-base.github.io/dataspaceProtocol) and [Decentralized Claims Protocol (DCP)](https://eclipse-dataspace-dcp.github.io/decentralized-claims-protocol) to facilitate seamless, standardised interactions between participants.
+Interoperability is essential for data spaces to function as collaborative, decentralized meshes of participants. With software agent (e.g. connectors) implementations leveraging [Dataspace Protocol (DSP)](https://eclipse-dataspace-protocol-base.github.io/DataspaceProtocol/) and [Decentralized Claims Protocol (DCP)](https://eclipse-dataspace-dcp.github.io/decentralized-claims-protocol) to facilitate seamless, standardised interactions between participants.
 
 Technical interoperability between individual participants can be guaranteed irrespective of the data space which is operating as a governance and business context on top of the mesh of participants. These protocols enable software agents (e.g. connectors) to exchange data and services without vendor lock-in, ensuring that integrations remain flexible, secure, and future-proof.
 
