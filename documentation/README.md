@@ -1,6 +1,6 @@
 # IDSA Rulebook
 
-## IDSA Rulebook 2026-3
+## IDSA Rulebook 2026-4
 
 The IDSA Rulebook sets out the principles and rules for trusted data sharing in data spaces. It distinguishes mandatory requirements from optional, value-adding practices and covers the functional, technical, operational and legal dimensions of creating and operating a data space. It helps data space initiatives define their rules, governance mechanisms and legal basis.
 
